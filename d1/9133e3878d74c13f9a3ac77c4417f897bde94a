@@ -1,0 +1,36 @@
+test/e2e/helpers_test.go
+  s_1ab27ebc13b499::t_e5cdce1ceb734a 234
+  s_1ab27ebc13b499::t_bf6616a7778e32 144
+internal/controller/pods.go
+  s_1ab27ebc13b499::t_0dd3a8e5235ea5 72,333
+internal/controller/pods_test.go
+  s_1ab27ebc13b499::t_a18d85816e978e 519-522,530,540,549-550,555-556
+  s_1ab27ebc13b499::t_6780a6f31f7352 45
+internal/controller/utils_test.go
+  s_1ab27ebc13b499::t_47143ab85c4615 73-77
+test/e2e/e2e_test.go
+  s_1ab27ebc13b499::t_bf6616a7778e32 262-263,286,716,959
+test/e2e/etcd_options_test.go
+  s_1ab27ebc13b499::t_bf6616a7778e32 118,187
+internal/controller/utils.go
+  s_1ab27ebc13b499::t_c3112e501334ca 57-60
+  s_1ab27ebc13b499::t_a6d1dfe27d3970 208,212
+internal/controller/etcdcluster_controller_test.go
+  s_1ab27ebc13b499::t_47fa4e6ef614dd 74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d19133e3878d74c13f9a3ac77c4417f897bde94a",
+  "prompts": {},
+  "sessions": {
+    "s_1ab27ebc13b499": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "ae9fcd3d-a46b-4dbd-a19a-2679db9aa845",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  }
+}
