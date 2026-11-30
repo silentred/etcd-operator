@@ -1,0 +1,112 @@
+internal/controller/nospace.go
+  s_5cc8a9633b9e2f::t_627ebead663dae 139
+  s_5cc8a9633b9e2f::t_603c7f6d15d1b0 31
+  s_5cc8a9633b9e2f::t_df99ebd8b69f60 145
+internal/controller/etcdmember.go
+  s_5cc8a9633b9e2f::t_63095968b46022 287
+  s_5cc8a9633b9e2f::t_0c411eea8a650b 38
+  s_5cc8a9633b9e2f::t_67072f5b60a409 521
+  s_5cc8a9633b9e2f::t_b5440f50be6474 751,755
+  s_5cc8a9633b9e2f::t_b89ce1fc8fb33e 490,498
+  s_5cc8a9633b9e2f::t_a8d88ba7b49046 553
+  s_5cc8a9633b9e2f::t_155a0ee564d5bb 574
+  s_5cc8a9633b9e2f::t_5d9f17116a3bec 534,538,542
+  s_5cc8a9633b9e2f::t_0c91fbfdaccdc7 299
+  s_5cc8a9633b9e2f::t_5446f6a3e31543 60-62
+  s_5cc8a9633b9e2f::t_83c4bf4a26535e 770
+  s_5cc8a9633b9e2f::t_89c233f4b8c5a0 776
+  s_5cc8a9633b9e2f::t_69e4a697f2bf56 268
+  s_5cc8a9633b9e2f::t_ed9befa1a0a9d2 510
+  s_5cc8a9633b9e2f::t_2c495a32d0aaff 613
+  s_9fad135c100407::t_846e6aef69a7bd 63
+  s_9fad135c100407::t_20695ac5f28b13 450
+  s_9fad135c100407::t_3fb2fc31c90494 657
+  s_9fad135c100407::t_033f505dab0625 292
+  s_9fad135c100407::t_79c46aeb0650eb 685
+  s_9fad135c100407::t_53eb0f1b8dabea 690
+  s_9fad135c100407::t_430565a3dcf512 305
+internal/logkeys/logkeys.go
+  s_5cc8a9633b9e2f::t_4d8242227c11f4 1-38
+internal/controller/etcdcluster_controller.go
+  s_5cc8a9633b9e2f::t_7bebca2eea6849 772
+  s_5cc8a9633b9e2f::t_2bf117ac8d5a8d 720
+  s_5cc8a9633b9e2f::t_a94aed1fa4f686 139-147
+  s_5cc8a9633b9e2f::t_28537370619aa3 390
+  s_5cc8a9633b9e2f::t_d3a7a00f8b6299 471
+  s_5cc8a9633b9e2f::t_70ec071b15503c 669
+  s_5cc8a9633b9e2f::t_cf676bc0ded80f 417
+  s_5cc8a9633b9e2f::t_18d7b502a560bd 788
+  s_5cc8a9633b9e2f::t_2956c537fe5df6 43
+  s_5cc8a9633b9e2f::t_b70a4930d0a6be 687
+  s_9fad135c100407::t_97b4c0d7575887 343,351,358
+  s_9fad135c100407::t_51f10be7609870 398
+  s_9fad135c100407::t_982b32c380cf40 170
+  s_9fad135c100407::t_3bbdc39fab21d0 160
+  s_9fad135c100407::t_93be94758e3c37 714
+  s_9fad135c100407::t_65577cd7898353 227
+  s_9fad135c100407::t_6a7bbab0febad9 430
+  s_9fad135c100407::t_ae48bf70c7443a 233
+  s_9fad135c100407::t_85740ff66ffd69 375
+  s_9fad135c100407::t_259288599c3533 421
+  s_9fad135c100407::t_aa1f16dc1e7dab 387
+  s_9fad135c100407::t_ebfbf01959b512 434
+  s_9fad135c100407::t_eddf714abf0908 391
+  s_9fad135c100407::t_7c47927bc58015 470
+  s_9fad135c100407::t_68633bd5d4d608 412
+  s_9fad135c100407::t_97643c58a2f799 633
+  s_9fad135c100407::t_9e47f712d8454c 803
+internal/etcdutils/etcdutils.go
+  s_5cc8a9633b9e2f::t_e1ed7cf230ebfb 66-67
+  s_5cc8a9633b9e2f::t_10cb18da9e4f99 19
+  s_5cc8a9633b9e2f::t_5074ea9154bed5 68-69
+  s_9fad135c100407::t_73cbd2e81a84c1 199
+  s_9fad135c100407::t_21479df2641df9 217
+  s_9fad135c100407::t_b33fa7a0dd9aae 208
+  h_c0d7905c95f933 57,65
+internal/controller/pods.go
+  s_5cc8a9633b9e2f::t_10cb18da9e4f99 43
+  s_9fad135c100407::t_41bdae2d4cb0ab 122
+  s_9fad135c100407::t_c4f1609709c336 503
+  s_9fad135c100407::t_439410e5bb3908 136
+  s_9fad135c100407::t_2c5b3d64d4c787 139
+internal/controller/quorum_recovery.go
+  s_5cc8a9633b9e2f::t_b5d2e73ac220ba 196
+  s_5cc8a9633b9e2f::t_f44788176129a3 217
+  s_5cc8a9633b9e2f::t_d2321a541cb323 215
+  s_5cc8a9633b9e2f::t_bec711c60fccac 248
+  s_5cc8a9633b9e2f::t_3bb55950985c28 18
+  s_9fad135c100407::t_347fc5f5bffbd7 106
+  s_9fad135c100407::t_23371d189050a6 91
+internal/controller/utils.go
+  s_9fad135c100407::t_a5c116ff92fa4b 172
+  s_9fad135c100407::t_f9e55ea3edfb24 203
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "453f8c4b1d70558882cfc349cc9921685e5a7660",
+  "prompts": {},
+  "humans": {
+    "h_c0d7905c95f933": {
+      "author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  },
+  "sessions": {
+    "s_5cc8a9633b9e2f": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "2b09f090-6b55-47a0-a8ab-04839ceb4a7e",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "shenmu.wy <shenmu.wy@antfin.com>"
+    },
+    "s_9fad135c100407": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "8d753098-2151-483d-9e56-b3e9d526f668",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  }
+}
