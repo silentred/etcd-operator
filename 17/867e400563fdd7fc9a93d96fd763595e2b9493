@@ -1,0 +1,23 @@
+internal/controller/etcdcluster_controller.go
+  s_1ab27ebc13b499::t_60b71c58cc8a53 34,40,42
+  s_1ab27ebc13b499::t_004fe60d013bf8 904-916
+internal/controller/utils_test.go
+  s_1ab27ebc13b499::t_b5ff4af55cfca1 15,19
+  s_1ab27ebc13b499::t_90498b7d116aab 99-145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "17867e400563fdd7fc9a93d96fd763595e2b9493",
+  "prompts": {},
+  "sessions": {
+    "s_1ab27ebc13b499": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "ae9fcd3d-a46b-4dbd-a19a-2679db9aa845",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  }
+}
