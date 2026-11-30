@@ -1,0 +1,58 @@
+internal/controller/quorum_recovery.go
+  s_9fad135c100407::t_347fc5f5bffbd7 106
+  s_9fad135c100407::t_23371d189050a6 91
+internal/controller/utils.go
+  s_9fad135c100407::t_a5c116ff92fa4b 172
+  s_9fad135c100407::t_f9e55ea3edfb24 203
+internal/etcdutils/etcdutils.go
+  s_9fad135c100407::t_73cbd2e81a84c1 202
+  s_9fad135c100407::t_21479df2641df9 220
+  s_9fad135c100407::t_b33fa7a0dd9aae 211
+internal/controller/etcdcluster_controller.go
+  s_9fad135c100407::t_97b4c0d7575887 343,351,358
+  s_9fad135c100407::t_51f10be7609870 398
+  s_9fad135c100407::t_982b32c380cf40 170
+  s_9fad135c100407::t_3bbdc39fab21d0 160
+  s_9fad135c100407::t_93be94758e3c37 714
+  s_9fad135c100407::t_65577cd7898353 227
+  s_9fad135c100407::t_6a7bbab0febad9 430
+  s_9fad135c100407::t_ae48bf70c7443a 233
+  s_9fad135c100407::t_85740ff66ffd69 375
+  s_9fad135c100407::t_259288599c3533 421
+  s_9fad135c100407::t_aa1f16dc1e7dab 387
+  s_9fad135c100407::t_ebfbf01959b512 434
+  s_9fad135c100407::t_eddf714abf0908 391
+  s_9fad135c100407::t_7c47927bc58015 470
+  s_9fad135c100407::t_68633bd5d4d608 412
+  s_9fad135c100407::t_97643c58a2f799 633
+  s_9fad135c100407::t_9e47f712d8454c 803
+internal/controller/pods.go
+  s_9fad135c100407::t_41bdae2d4cb0ab 122
+  s_9fad135c100407::t_c4f1609709c336 503
+  s_9fad135c100407::t_439410e5bb3908 136
+  s_9fad135c100407::t_2c5b3d64d4c787 139
+internal/controller/etcdmember.go
+  s_9fad135c100407::t_846e6aef69a7bd 63
+  s_9fad135c100407::t_20695ac5f28b13 450
+  s_9fad135c100407::t_3fb2fc31c90494 657
+  s_9fad135c100407::t_033f505dab0625 292
+  s_9fad135c100407::t_79c46aeb0650eb 685
+  s_9fad135c100407::t_53eb0f1b8dabea 690
+  s_9fad135c100407::t_430565a3dcf512 305
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5825caaead32078781a695317c24246785a0f01a",
+  "prompts": {},
+  "sessions": {
+    "s_9fad135c100407": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "8d753098-2151-483d-9e56-b3e9d526f668",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  }
+}
