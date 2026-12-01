@@ -1,0 +1,30 @@
+internal/controller/etcdcluster_controller_test.go
+  h_c0d7905c95f933 499
+internal/controller/etcdmember_test.go
+  h_c0d7905c95f933 110
+internal/controller/pods_test.go
+  h_c0d7905c95f933 519,530,540,549,555
+internal/controller/utils.go
+  h_c0d7905c95f933 52,54,60
+internal/controller/utils_test.go
+  h_c0d7905c95f933 137
+test/e2e/e2e_test.go
+  h_c0d7905c95f933 276,286,296,716,959
+test/e2e/etcd_options_test.go
+  h_c0d7905c95f933 37,118,187
+test/e2e/helpers_test.go
+  h_c0d7905c95f933 144,235
+test/e2e/upgrade_test.go
+  h_c0d7905c95f933 18,106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "111ec3af18ce1c05694e56bfe3cd67ee92b9a922",
+  "prompts": {},
+  "humans": {
+    "h_c0d7905c95f933": {
+      "author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  }
+}
