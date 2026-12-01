@@ -1,0 +1,31 @@
+internal/etcdutils/etcdutils.go
+  s_4eb18438924cf8::t_875fa3dba3703b 216
+internal/controller/pods.go
+  s_4eb18438924cf8::t_f7172bb364d453 121,135,138,502
+internal/controller/logkeys.go
+  s_4eb18438924cf8::t_483717bedf09a4 1-25
+internal/controller/nospace.go
+  s_4eb18438924cf8::t_f7172bb364d453 137,143
+internal/controller/quorum_recovery.go
+  s_4eb18438924cf8::t_f7172bb364d453 195,214,216,247
+internal/controller/etcdmember.go
+  s_4eb18438924cf8::t_f7172bb364d453 61,267,286,291,533,537,573,750,754
+internal/controller/etcdcluster_controller.go
+  s_4eb18438924cf8::t_f7172bb364d453 143-144,470,632,686,719
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6d7b53295f3eab669017695a746c6e471d2949ca",
+  "prompts": {},
+  "sessions": {
+    "s_4eb18438924cf8": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "09eb6a60-af28-4a44-942a-d105fc14b7bf",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  }
+}
