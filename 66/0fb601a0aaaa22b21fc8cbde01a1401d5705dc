@@ -1,0 +1,76 @@
+internal/etcdutils/etcdutils.go
+  h_c0d7905c95f933 56,64,207
+  s_5cc8a9633b9e2f::t_e1ed7cf230ebfb 65-66
+  s_5cc8a9633b9e2f::t_5074ea9154bed5 67-68
+  s_4eb18438924cf8::t_875fa3dba3703b 216
+internal/controller/etcdcluster_controller.go
+  s_9fad135c100407::t_7c47927bc58015 459
+  s_9fad135c100407::t_eddf714abf0908 380
+  s_5cc8a9633b9e2f::t_cf676bc0ded80f 406
+  s_5cc8a9633b9e2f::t_7bebca2eea6849 761
+  s_5cc8a9633b9e2f::t_18d7b502a560bd 777
+  s_4eb18438924cf8::t_f7172bb364d453 460,622,676,709
+  h_c0d7905c95f933 160,401,410,658,703
+internal/controller/etcdmember.go
+  s_5cc8a9633b9e2f::t_5d9f17116a3bec 539
+  s_5cc8a9633b9e2f::t_2c495a32d0aaff 610
+  s_5cc8a9633b9e2f::t_ed9befa1a0a9d2 507
+  s_5cc8a9633b9e2f::t_89c233f4b8c5a0 773
+  s_5cc8a9633b9e2f::t_83c4bf4a26535e 767
+  s_9fad135c100407::t_79c46aeb0650eb 682
+  s_5cc8a9633b9e2f::t_0c91fbfdaccdc7 296
+  s_5cc8a9633b9e2f::t_b89ce1fc8fb33e 487,495
+  s_5cc8a9633b9e2f::t_a8d88ba7b49046 550
+  s_9fad135c100407::t_3fb2fc31c90494 654
+  s_9fad135c100407::t_20695ac5f28b13 447
+  s_5cc8a9633b9e2f::t_67072f5b60a409 518
+  s_9fad135c100407::t_53eb0f1b8dabea 687
+  s_4eb18438924cf8::t_f7172bb364d453 59,265,284,289,531,535,571,748
+  h_c0d7905c95f933 60,752
+internal/controller/pods.go
+  s_4eb18438924cf8::t_f7172bb364d453 503
+  h_c0d7905c95f933 121,122,136,139
+internal/controller/logkeys.go
+  s_4eb18438924cf8::t_483717bedf09a4 1-18,19-24
+internal/controller/nospace.go
+  s_4eb18438924cf8::t_f7172bb364d453 137,143
+internal/controller/quorum_recovery.go
+  s_4eb18438924cf8::t_f7172bb364d453 195,214,216,247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "660fb601a0aaaa22b21fc8cbde01a1401d5705dc",
+  "prompts": {},
+  "humans": {
+    "h_c0d7905c95f933": {
+      "author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  },
+  "sessions": {
+    "s_4eb18438924cf8": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "09eb6a60-af28-4a44-942a-d105fc14b7bf",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "shenmu.wy <shenmu.wy@antfin.com>"
+    },
+    "s_5cc8a9633b9e2f": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "2b09f090-6b55-47a0-a8ab-04839ceb4a7e",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "shenmu.wy <shenmu.wy@antfin.com>"
+    },
+    "s_9fad135c100407": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "8d753098-2151-483d-9e56-b3e9d526f668",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  }
+}
