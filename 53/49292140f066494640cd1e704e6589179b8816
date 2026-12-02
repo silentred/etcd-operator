@@ -1,0 +1,20 @@
+internal/controller/etcdcluster_controller.go
+  h_c0d7905c95f933 160,401,410,658,703
+internal/controller/etcdmember.go
+  h_c0d7905c95f933 60
+internal/controller/pods.go
+  h_c0d7905c95f933 122,139
+internal/etcdutils/etcdutils.go
+  h_c0d7905c95f933 207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5349292140f066494640cd1e704e6589179b8816",
+  "prompts": {},
+  "humans": {
+    "h_c0d7905c95f933": {
+      "author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  }
+}
