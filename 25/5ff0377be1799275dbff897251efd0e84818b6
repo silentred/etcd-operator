@@ -1,0 +1,16 @@
+internal/controller/utils.go
+  h_c0d7905c95f933 57-58
+pkg/certificate/auto/provider.go
+  h_c0d7905c95f933 335-336
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "255ff0377be1799275dbff897251efd0e84818b6",
+  "prompts": {},
+  "humans": {
+    "h_c0d7905c95f933": {
+      "author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  }
+}
