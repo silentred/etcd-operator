@@ -1,0 +1,14 @@
+internal/controller/pods.go
+  h_c0d7905c95f933 121-122,136,139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bb5874ac3bb31619e902a37a136c11e0764338f0",
+  "prompts": {},
+  "humans": {
+    "h_c0d7905c95f933": {
+      "author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  }
+}
