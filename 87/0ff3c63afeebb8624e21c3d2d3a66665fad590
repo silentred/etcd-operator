@@ -1,0 +1,14 @@
+internal/controller/etcdcluster_controller.go
+  h_c0d7905c95f933 909
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "870ff3c63afeebb8624e21c3d2d3a66665fad590",
+  "prompts": {},
+  "humans": {
+    "h_c0d7905c95f933": {
+      "author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  }
+}
