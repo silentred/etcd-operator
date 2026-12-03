@@ -1,0 +1,23 @@
+cmd/main.go
+  s_042e038e7654dc::t_7c44dcf6b473e9 222
+  s_042e038e7654dc::t_7f33f6023a738b 22,24,29,33,71,73-74,106-111,155,206-221
+cmd/main_test.go
+  s_042e038e7654dc::t_4320c0cfd29474 1-16
+  s_042e038e7654dc::t_fb7e901cfe9592 17-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bb6aa3416094f9ff98bfdbc6ddf9b78bc956a3fa",
+  "prompts": {},
+  "sessions": {
+    "s_042e038e7654dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e831-86ac-7480-b782-9f762bc0c18b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  }
+}
