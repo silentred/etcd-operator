@@ -1,0 +1,25 @@
+hack/boilerplate/README.md
+  s_3f2010352ee67a::t_a778e62c716d30 3-5,7,9-10
+Makefile
+  s_3f2010352ee67a::t_a778e62c716d30 82-83,227-234
+  s_3f2010352ee67a::t_8eada67277c6b2 235
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5eec67553a1f1841a333df67793b63a9a9f9733b",
+  "prompts": {},
+  "sessions": {
+    "s_3f2010352ee67a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bfdd-25ce-7f00-900b-44a04b9e34e1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a778e62c716d30": 1
+  }
+}

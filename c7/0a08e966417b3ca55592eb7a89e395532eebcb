@@ -1,0 +1,56 @@
+hack/boilerplate/boilerplate.go.txt
+  s_5422f0de067af3::t_98ad7b579fc2a9 15
+hack/boilerplate/README.md
+  s_5422f0de067af3::t_b952751621f9d8 1-2,6,8
+  s_5422f0de067af3::t_159291809d8bfb 7,9
+  s_5422f0de067af3::t_7090dc7a573906 3-5
+hack/boilerplate/boilerplate.txt
+  s_5422f0de067af3::t_98ad7b579fc2a9 1-13
+internal/controller/nospace_test.go
+  s_5422f0de067af3::t_247b02f5e4a7c3 1
+.golangci.yml
+  s_5422f0de067af3::t_89941230dbf82b 27,53-54
+Makefile
+  s_5422f0de067af3::t_98ad7b579fc2a9 83
+api/v1alpha1/etcdhealthmonitor_types.go
+  s_5422f0de067af3::t_247b02f5e4a7c3 1
+internal/controller/pods.go
+  s_5422f0de067af3::t_247b02f5e4a7c3 8
+hack/boilerplate/boilerplate.sh.txt
+  s_5422f0de067af3::t_29ebcde5014fc4 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "c70a08e966417b3ca55592eb7a89e395532eebcb",
+  "prompts": {},
+  "sessions": {
+    "s_5422f0de067af3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bacb-7929-7dd3-9302-e3e4f093804f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  },
+  "trace_turns": {
+    "t_159291809d8bfb": 10,
+    "t_24383794b0a73c": 1,
+    "t_247b02f5e4a7c3": 10,
+    "t_29ebcde5014fc4": 1,
+    "t_2fccbc7b9f3965": 1,
+    "t_6b06814c127d23": 1,
+    "t_6f75f9663af4b1": 4,
+    "t_7090dc7a573906": 11,
+    "t_88b9508d34a01b": 4,
+    "t_89941230dbf82b": 6,
+    "t_98ad7b579fc2a9": 1,
+    "t_af5c9e7f57f7d1": 1,
+    "t_b1d5a824e0cbbf": 1,
+    "t_b952751621f9d8": 1,
+    "t_bed2d0113ad97b": 7,
+    "t_df18883dc240e3": 1,
+    "t_fd121811e0e544": 3
+  }
+}

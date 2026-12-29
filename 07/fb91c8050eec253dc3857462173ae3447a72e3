@@ -1,0 +1,54 @@
+hack/boilerplate/README.md
+  s_5422f0de067af3::t_b952751621f9d8 1-2,6,8
+  s_3f2010352ee67a::t_a778e62c716d30 3-5,7,9-10
+.golangci.yml
+  s_5422f0de067af3::t_89941230dbf82b 27,53-54
+hack/boilerplate/boilerplate.txt
+  s_5422f0de067af3::t_8d29c8143c8a2f 1-13
+api/v1alpha1/etcdhealthmonitor_types.go
+  h_c0d7905c95f933 1
+internal/controller/nospace_test.go
+  h_c0d7905c95f933 1
+internal/controller/pods.go
+  h_c0d7905c95f933 8
+Makefile
+  s_3f2010352ee67a::t_a778e62c716d30 82-83,227-234
+  s_3f2010352ee67a::t_8eada67277c6b2 235
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "07fb91c8050eec253dc3857462173ae3447a72e3",
+  "prompts": {},
+  "humans": {
+    "h_c0d7905c95f933": {
+      "author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  },
+  "sessions": {
+    "s_3f2010352ee67a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bfdd-25ce-7f00-900b-44a04b9e34e1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shenmu.wy <shenmu.wy@antfin.com>"
+    },
+    "s_5422f0de067af3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bacb-7929-7dd3-9302-e3e4f093804f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  },
+  "trace_turns": {
+    "t_159291809d8bfb": 10,
+    "t_29ebcde5014fc4": 1,
+    "t_7090dc7a573906": 11,
+    "t_89941230dbf82b": 6,
+    "t_98ad7b579fc2a9": 1,
+    "t_b952751621f9d8": 1
+  }
+}

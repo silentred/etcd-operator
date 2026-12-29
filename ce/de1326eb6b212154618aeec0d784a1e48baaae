@@ -1,0 +1,18 @@
+api/v1alpha1/etcdhealthmonitor_types.go
+  h_c0d7905c95f933 1
+internal/controller/nospace_test.go
+  h_c0d7905c95f933 1
+internal/controller/pods.go
+  h_c0d7905c95f933 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "cede1326eb6b212154618aeec0d784a1e48baaae",
+  "prompts": {},
+  "humans": {
+    "h_c0d7905c95f933": {
+      "author": "shenmu.wy <shenmu.wy@antfin.com>"
+    }
+  }
+}
